@@ -17,6 +17,7 @@ from pathlib import Path
 
 PATH = Path("places.json")
 ARTICLES = {
+    "GR131 La Palma (El Bastón)": [("es", "Caldera de Taburiente"), ("es", "Roque de los Muchachos")],
     "Uracher Wasserfall": [("de", "Uracher Wasserfall")],
     "Görlitz": [("de", "Görlitz")],
     "Bad Wimpfen": [("de", "Bad Wimpfen")],
