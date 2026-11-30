@@ -15,6 +15,9 @@ from pathlib import Path
 
 DATA = Path("places.json")
 SOURCES = {
+    "GR131 La Palma (El Bastón)": [
+        "https://hiking-trails.com/wp-content/uploads/2026/03/GR-131-La-Palma.gpx",
+    ],
     "Leutascher Geisterklamm": [
         "https://tirol.mapservices.eu/nefos_app/api/gpx/imx_xR7kIE5LaSrqNTM6/de/generate/32118038",
     ],
@@ -161,7 +164,7 @@ def main():
                 if nearest > MAX_RADIUS_KM:
                     raise ValueError(f"Trail is {nearest:.1f} km away from place pin")
                 length = sum(km(a, b) for a, b in zip(points, points[1:]))
-                expected_bounds = {"Ruta del Cares":(7,30), "Stoos Ridge Hike":(3.5,8), "Bisse de Gorperi":(12,19), "Tre Cime di Lavaredo":(6,14), "Rifugio Giussani":(2,18)}
+                expected_bounds = {"GR131 La Palma (El Bastón)":(58,75), "Ruta del Cares":(7,30), "Stoos Ridge Hike":(3.5,8), "Bisse de Gorperi":(12,19), "Tre Cime di Lavaredo":(6,14), "Rifugio Giussani":(2,18)}
                 if place["name"] in expected_bounds:
                     lo, hi = expected_bounds[place["name"]]
                     if not (lo <= length <= hi):
@@ -170,6 +173,8 @@ def main():
                     raise ValueError(f"Incomplete Liechtenstein Trail: {length:.1f} km")
                 if not (0.15 <= length <= 90):
                     raise ValueError(f"Suspicious trail length: {length:.1f} km")
+                if place["name"] == "GR131 La Palma (El Bastón)" and any(not (28.42 <= p[0] <= 28.86 and -18.02 <= p[1] <= -17.70) for p in points):
+                    raise ValueError("GPX points outside La Palma bounds")
                 points = simplify(points)
                 place["route"] = {
                     **(place.get("route") or {}),
