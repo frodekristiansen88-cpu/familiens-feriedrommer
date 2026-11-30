@@ -55431,5 +55431,39 @@
         "note": "Uformell tradisjonell berlinsk kro med klassiske retter og stemningsfullt interiør."
       }
     ]
+  },
+  {
+    "id": "6j69x7rQrV72rJV4",
+    "name": "GR131 La Palma (El Bastón)",
+    "country": "Spania",
+    "category": "Fotturer",
+    "lat": 28.75472,
+    "lng": -17.885,
+    "description": "En spektakulær og krevende fjellvandring over skyene langs Caldera de Taburiente, gjennom furuskog, kratere og svart vulkanlandskap på Ruta de los Volcanes. Flott for utsikt og stjernehimmel.",
+    "video": "https://www.facebook.com/reel/1441495707395531",
+    "todoist": "https://app.todoist.com/app/task/6j69x7rQrV72rJV4",
+    "info": "https://www.senderosdelapalma.es/en/footpaths/list-of-footpaths/long-distance-footpaths/",
+    "details": "OM TUREN\nGR131 «El Bastón» krysser øya på fjellryggen. Den første etappen stiger fra havnivå til høyfjell ved observatoriene, den andre følger den dramatiske kanten av Caldera de Taburiente, og den tredje følger vulkanruten sørover til havet ved fyret.\n\nETAPPER\n• 1: Puerto de Tazacorte – Roque de los Muchachos: 16,9 km. Svært bratt stigning, høydeforskjell over 2 000 m, lokalt klassifisert som ekstremt krevende.\n• 2: Roque de los Muchachos – Refugio de El Pilar: 26,1 km. Lange, luftige fjellrygger, vekslende stigninger og furuskog.\n• 3: Refugio de El Pilar – Faro de Fuencaliente: 23,7 km. Ruta de los Volcanes, lava, kratere, skog og kyst.\n• 4-dagersalternativ: Del etappe 2 med overnatting i ubemannede Refugio Punta de los Roques, 20 sengeplasser, enkel standard, sovepose må med. Vann fra oppsamlingstank må renses.\n\nOVERNATTING OG TRANSPORT\n• Ingen ordinær overnatting ved Roque de los Muchachos: avtal taxi ned til hotell og tilbake, eller undersøk lovlig bivuakk med tillatelse.\n• Campingområdet ved Refugio de El Pilar krever forhåndstillatelse; vilkår hos Cabildo. Villcamping uten tillatelse ikke lov. Offisiell FAQ omtaler søknad om bivuakk minst 10 dager før.\n• Ingen rutebuss til Roque de los Muchachos eller Refugio de El Pilar. Planlegg taxi eller følgebil.\n• Ta med rikelig mat og vann; få pålitelige vannkilder, og vann må enkelte steder renses.\n\nÅRSTID, VANSKELIGHET OG SIKKERHET\n• Aktuell vintervandring (typisk november–mars), men fjellet kan ha kulde, kraftig vind, tåke og snø. Sommer kan være svært varm.\n• God erfaring med krevende fjellturer og lange etapper anbefales. Solvern, varme lag, regnjakke, solid fottøy og offline-kart.\n• OBS per 30.11.2026: Offisielle kilder er MOTSTRIDENDE om rasstengning mellom Puerto de Tazacorte og El Time: Caminos Naturales varsler stengt, Cabildos etappeside viser åpen. Kontroller aktuell status direkte hos myndighetene før tur og følg sperringer.\n• GPX fra tredjepart er foreløpig, ikke godkjent som navigasjon eller kontrollert mot stengninger. Kartnålen er ved Roque de los Muchachos på ruten, ikke ved turstart.\n\nKILDER\nOffisielle etapper og turstatus: [Long distance footpaths](https://www.senderosdelapalma.es/en/footpaths/list-of-footpaths/long-distance-footpaths/)\nOffisiell FAQ om camping og vann: [Faq&#8217;s](https://www.senderosdelapalma.es/en/faqs/)\nTurguiden med GPX: [GR 131 La Palma - Hiking Trails](https://hiking-trails.com/trail/gr-131-la-palma/)\nVarsel om ras: [La Palma Nature Trail. GR 131 \"El Bastón\"](https://caminosnaturales.es/en/red-de-caminos-naturales/camino-detalle/sector-canario/la-palma/la-palma-gr131)",
+    "image": "",
+    "imageCredit": "",
+    "imageSource": "",
+    "imageLicense": "",
+    "routeType": "Flerdagstur",
+    "routeUrl": "https://hiking-trails.com/wp-content/uploads/2026/03/GR-131-La-Palma.gpx",
+    "routeSource": "https://hiking-trails.com/trail/gr-131-la-palma/",
+    "tags": [
+      "Fjell",
+      "Flerdagstur",
+      "Kanariøyene",
+      "Krevende",
+      "La Palma",
+      "Stjernekikking",
+      "Utsiktspunkter",
+      "Vintertur",
+      "Vulkaner"
+    ],
+    "routeNote": "",
+    "route": {},
+    "stops": []
   }
 ]
