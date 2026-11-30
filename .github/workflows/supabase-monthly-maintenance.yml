@@ -1,0 +1,56 @@
+name: Månedlig kontroll av Supabase og GitHub-aktivitet
+
+on:
+  schedule:
+    # En dokumentert kontroll/commit per måned hindrer 60 dagers inaktivitet i offentlig GitHub-repo.
+    - cron: "23 5 1 * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/supabase-monthly-maintenance.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: supabase-monthly-maintenance
+  cancel-in-progress: false
+
+jobs:
+  verify-and-record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Bekreft databaseaktivitet fra read-only Supabase-endepunkt
+        env:
+          # Dette er en publiserbar nøkkel, ikke en administratornøkkel.
+          SUPABASE_PUBLISHABLE_KEY: sb_publishable_ra-jdoS-RHdmtrnee8Uz3Q_t70wcDMC
+        run: |
+          set -euo pipefail
+          curl --fail-with-body --silent --show-error --retry 3 --retry-delay 5 \
+            --connect-timeout 10 --max-time 25 \
+            -H "apikey: ${SUPABASE_PUBLISHABLE_KEY}" \
+            -H "Accept: application/json" \
+            "https://behmlnidshowsmufuvyq.supabase.co/rest/v1/project_activity_ping?select=id&limit=1" \
+            | jq -e 'length == 1 and .[0].id == 1' >/dev/null
+      - name: Lagre dato for vellykket kontroll og holde GitHub-repoet aktivt
+        run: |
+          set -euo pipefail
+          mkdir -p ops
+          date -u +'%Y-%m-%dT%H:%M:%SZ' > ops/supabase-last-verified-utc.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add ops/supabase-last-verified-utc.txt
+          git commit -m "Registrer månedlig vellykket Supabase-kontroll"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep "$((attempt * 3))"
+          done
+          exit 1
