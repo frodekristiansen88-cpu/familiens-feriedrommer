@@ -1,0 +1,55 @@
+name: Hold Supabase aktiv
+
+on:
+  schedule:
+    # UTC: 01:07, 09:07 og 17:07. Daglig og skilt fra timebasert Todoist-synk.
+    - cron: "7 1,9,17 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/supabase-ping.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Kontroller at Supabase svarer på skrivebeskyttet databasespørring
+        env:
+          SUPABASE_URL: https://behmlnidshowsmufuvyq.supabase.co
+          # Publiserbar nøkkel (ikke en service-role-nøkkel), også brukt i trip-cloud.js.
+          SUPABASE_PUBLISHABLE_KEY: sb_publishable_ra-jdoS-RHdmtrnee8Uz3Q_t70wcDMC
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import time
+          import urllib.error
+          import urllib.request
+
+          url = os.environ["SUPABASE_URL"] + "/rest/v1/project_activity_ping?select=id&limit=1"
+          request = urllib.request.Request(
+              url,
+              headers={
+                  "apikey": os.environ["SUPABASE_PUBLISHABLE_KEY"],
+                  "Accept": "application/json",
+                  "User-Agent": "FamiliensFeriedrommer-GitHubActions-Ping/1.0",
+              },
+          )
+          for attempt in range(1, 4):
+              try:
+                  with urllib.request.urlopen(request, timeout=15) as response:
+                      rows = json.load(response)
+                  if rows != [{"id": 1}]:
+                      raise RuntimeError("Uventet svar fra read-only ping-tabellen")
+                  print("OK: Supabase database forespurt, fast rad mottatt.")
+                  break
+              except (urllib.error.URLError, ValueError, RuntimeError) as exc:
+                  if attempt == 3:
+                      raise
+                  print(f"Pingforsøk {attempt} feilet: {exc}. Prøver igjen.")
+                  time.sleep(attempt * 5)
+          PY
