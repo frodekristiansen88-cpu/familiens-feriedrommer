@@ -59307,11 +59307,11 @@
     "category": "Fotturer",
     "lat": 47.384754,
     "lng": 10.968417,
-    "description": "Alpin dagstur fra Ehrwalder Alm via Seebensee til Coburger Hütte ved Drachensee.",
+    "description": "Alpin dagstur fra Ehrwalder Alm via Seebensee til Coburger Hütte ved Drachensee, med turkise fjellvann og spektakulær utsikt.",
     "video": "https://www.facebook.com/reel/1840955137057038",
     "todoist": "https://app.todoist.com/app/task/6j7H6Mcv6J47R56W",
     "info": "https://zugspitzarena.com/de/Zwei-Bergseen-ein-Erlebnis-Wanderung-zum-Seebensee-und-Drachensee_tour_232837",
-    "details": "13,48 km tur-retur fra Ehrwalder Alm. Gondol fra Ehrwald; bratt siste stigning til Coburger Hütte. Sjekk snøforhold, gondol og hyttas åpningstider.",
+    "details": "Opplastet GPX viser 13,48 km tur-retur med 838 GPS-punkter. Ta gondolen fra Ehrwald til Ehrwalder Alm. Bratt siste stigning til Coburger Hütte. Beregn omtrent 500 høydemeter, sjekk snøforhold, gondolens drift og hyttas åpningstider. Anbefalt sommer og tidlig høst. Matservering på fjellhytte når åpen.\n\nADGANG OG AVGIFT\nSelve fotturen er normalt gratis; gondol koster ekstra.",
     "image": "",
     "imageCredit": "",
     "imageSource": "",
@@ -59320,13 +59320,13 @@
     "routeUrl": "",
     "routeSource": "https://www.tyrol.tl/en/leisure-activities/mountains-and-hiking/to-the-coburg-mountain-hut/",
     "tags": [
+      "Alpevandring",
+      "Fjellhytte",
       "Fjelltur",
       "Fjellvann",
-      "Alpevandring",
-      "Utsiktspunkt",
-      "Fjellhytte",
+      "Gondol",
       "Tirol",
-      "Gondol"
+      "Utsiktspunkt"
     ],
     "routeNote": "Opplastet GPX © Peer GmbH (2022). Kontrollert lengde og kontinuitet, ikke kvalitetssikret for navigasjon.",
     "route": {
@@ -62696,11 +62696,11 @@
     "category": "Fotturer",
     "lat": 43.1513334531337,
     "lng": -4.917777003720403,
-    "description": "Krevende flerdagers rundtur i Picos de Europa med overnatting på fjellhytter.",
+    "description": "Krevende rundtur på ca. 60 km over fire dager i den vestlige delen av Picos de Europa, med tre netter på fjellhytter.",
     "video": "https://www.facebook.com/reel/987696371048262",
     "todoist": "https://app.todoist.com/app/task/6j7H7VqWX7r89GW4",
-    "info": "https://edicionesdesnivel.com/multimedia/tracks-anillo-picos/",
-    "details": "Opplastet GPX for Anillo Vindio via Aliseda: 48,56 km, kortere enn videoens ca. 60 km. Ikke bekreftet at videoens etappevalg er identisk. Bestill hytter, sjekk lokale forhold og regler.",
+    "info": "https://www.traileasy.com/trails/anillo-vindio",
+    "details": "Anillo Vindio er den korteste av de tre Anillo de Picos-rutene. Etappeforslag: Posada de Valdeón via Caín til Vega de Ario; videre til Vegarredonda (via Aliseda); deretter Vegabaño; tilbake til Posada de Valdeón. Omtrent 3500–3900 høydemeter, avhengig av variant. Bestill fjellhytter og eventuell niste på forhånd. Kontroller regler for overnatting ute, snø, vær og hytteåpning. Vanlig sesong juni–september. Krevende steinete fjellterreng; GPS-spor erstatter ikke navigasjonskompetanse.",
     "image": "",
     "imageCredit": "",
     "imageSource": "",
@@ -62709,13 +62709,13 @@
     "routeUrl": "https://edicionesdesnivel.com/static/pdf/Anillo-Vindio-por-Aliseda.gpx",
     "routeSource": "https://edicionesdesnivel.com/multimedia/tracks-anillo-picos/",
     "tags": [
-      "Flerdagstur",
       "Fjelltur",
+      "Flerdagstur",
       "Hytte til hytte",
-      "Rundtur",
       "Nasjonalpark",
-      "Utsiktspunkt",
-      "Picos de Europa"
+      "Picos de Europa",
+      "Rundtur",
+      "Utsiktspunkt"
     ],
     "routeNote": "Opplastet GPX via Aliseda, 48,56 km; forenklet til kartvisning. Ikke kvalitetssikret for navigasjon eller stengninger.",
     "route": {
@@ -65843,24 +65843,27 @@
     "name": "Cadini di Misurina",
     "country": "Italia",
     "category": "Fotturer",
-    "description": "Tur-retur fra Rifugio Auronzo. Utsatte partier ved utsiktspunktet.",
+    "lat": 46.611873507499695,
+    "lng": 12.29644775390625,
+    "description": "Kort fjelltur til et spektakulært utsiktspunkt mot de spisse fjelltoppene i Cadini di Misurina.",
     "video": "https://www.facebook.com/reel/1646501096855851",
     "todoist": "https://app.todoist.com/app/task/6j7HC8W733M5HpjW",
     "info": "https://gpxwrap.com/portfolio-item/cadini-di-misurina/",
-    "details": "Tur-retur fra Rifugio Auronzo. Utsatte partier ved utsiktspunktet.",
+    "details": "Ca. 3,2 km tur-retur fra Rifugio Auronzo. Moderat, med utsatte partier og bratte stup nær utsiktspunktet. Kan kombineres med Tre Cime di Lavaredo. Kontroller gjeldende regler for parkering, buss og reservasjon før avreise. Unngå utsatte partier ved dårlig vær.",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cadini_di_Misurina.jpg?width=800",
     "imageCredit": "rachel_thecat",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Cadini_di_Misurina.jpg",
     "imageLicense": "CC BY-SA 2.0",
     "routeType": "Dagstur",
-    "tags": [
-      "Dolomittene",
-      "Fjelltur"
-    ],
-    "stops": [],
-    "lat": 46.611873507499695,
-    "lng": 12.29644775390625,
+    "routeUrl": "",
     "routeSource": "https://gpxwrap.com/portfolio-item/cadini-di-misurina/",
+    "tags": [
+      "Alpevandring",
+      "Dolomittene",
+      "Fjelltur",
+      "Sjekk avgift",
+      "Utsiktspunkt"
+    ],
     "routeNote": "Tur-retur fra Rifugio Auronzo. Utsatte partier ved utsiktspunktet. Opplastet GPX, ikke kontrollert mot stengninger.",
     "route": {
       "coordinates": [
@@ -66523,31 +66526,36 @@
       ],
       "distanceKm": 3.37,
       "confidence": "Kontrollert GPX-geometri"
-    }
+    },
+    "stops": []
   },
   {
     "id": "6j7HC8RgwgQJGqwW",
     "name": "Alta Via 1 (Dolomittene)",
     "country": "Italia",
     "category": "Fotturer",
-    "description": "Langdistansetur fra Lago di Braies mot Belluno. Bestill fjellhytter tidlig.",
+    "lat": 46.69972,
+    "lng": 12.08539,
+    "description": "Klassisk flerdagerstur gjennom Dolomittene med overnatting på fjellhytter.",
     "video": "https://www.facebook.com/reel/1646501096855851",
     "todoist": "https://app.todoist.com/app/task/6j7HC8RgwgQJGqwW",
     "info": "https://walkingenglishman.com/europeldp/03altavia1.html",
-    "details": "Langdistansetur fra Lago di Braies mot Belluno. Bestill fjellhytter tidlig.",
+    "details": "Videoen oppgir ca. 114 km og 7–12 dager. Rutelengden varierer med etappevalg. Start ved Lago di Braies og gå sørover mot Belluno-området. Bestill fjellhytter tidlig, gjerne fra høsten før. Krevende fjellterreng; sjekk snø, vær og aktuelle rutealternativer.",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lago_Di_Braies_Alta_Via_1.jpg?width=800",
     "imageCredit": "Mdubb89",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Lago_Di_Braies_Alta_Via_1.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "routeType": "Flerdagstur",
-    "tags": [
-      "Dolomittene",
-      "Fjelltur"
-    ],
-    "stops": [],
-    "lat": 46.69972,
-    "lng": 12.08539,
+    "routeUrl": "",
     "routeSource": "https://walkingenglishman.com/europeldp/03altavia1.html",
+    "tags": [
+      "Alpevandring",
+      "Dolomittene",
+      "Fjelltur",
+      "Flerdagstur",
+      "Hytte til hytte",
+      "Langdistansetur"
+    ],
     "routeNote": "Langdistansetur fra Lago di Braies mot Belluno. Bestill fjellhytter tidlig. Opplastet GPX, ikke kontrollert mot stengninger.",
     "route": {
       "coordinates": [
@@ -70290,31 +70298,34 @@
       ],
       "distanceKm": 119.03,
       "confidence": "Kontrollert GPX-geometri"
-    }
+    },
+    "stops": []
   },
   {
     "id": "6j7HC8W2xh7q6hW4",
     "name": "Sentiero degli Dei (Path of the Gods)",
     "country": "Italia",
     "category": "Fotturer",
-    "description": "Bomerano–Nocelle, ikke videre til Positano. Kortere variant enn videoen.",
+    "lat": 40.6292449,
+    "lng": 14.539765,
+    "description": "Panoramatur langs fjellsiden over Amalfikysten fra Bomerano via Nocelle til Positano.",
     "video": "https://www.facebook.com/reel/1646501096855851",
     "todoist": "https://app.todoist.com/app/task/6j7HC8W2xh7q6hW4",
     "info": "https://hikeload.com/trails/sentiero-degli-dei",
-    "details": "Bomerano–Nocelle, ikke videre til Positano. Kortere variant enn videoen.",
+    "details": "Ca. 8,5 km én vei for varianten i videoen. Hovedsakelig nedover med mange trapper mot slutten. Buss fra Amalfi til Bomerano og retur med buss eller ferge fra Positano. Ta med nok vann og unngå sterk sommervarme. Kontroller transport og stiforhold.",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sentiero_degli_Dei_Campania.jpg?width=800",
     "imageCredit": "Wolfgang Moroder",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Sentiero_degli_Dei_Campania.jpg",
     "imageLicense": "CC BY-SA 3.0",
     "routeType": "Dagstur",
+    "routeUrl": "",
+    "routeSource": "https://hikeload.com/trails/sentiero-degli-dei",
     "tags": [
       "Amalfikysten",
-      "Fjelltur"
+      "Fjelltur",
+      "Kystvandring",
+      "Utsiktspunkt"
     ],
-    "stops": [],
-    "lat": 40.6292449,
-    "lng": 14.539765,
-    "routeSource": "https://hikeload.com/trails/sentiero-degli-dei",
     "routeNote": "Bomerano–Nocelle, ikke videre til Positano. Kortere variant enn videoen. Opplastet GPX, ikke kontrollert mot stengninger.",
     "route": {
       "coordinates": [
@@ -72561,31 +72572,36 @@
       ],
       "distanceKm": 5.19,
       "confidence": "Kontrollert GPX-geometri"
-    }
+    },
+    "stops": []
   },
   {
     "id": "6j7HC8VGRQGPwJJ4",
     "name": "Sentiero dei Limoni (Path of the Lemons)",
     "country": "Italia",
     "category": "Fotturer",
-    "description": "Utdrag fra etappe Maiori–Amalfi, snudd til Minori–Maiori. Avgrenset ved basilikaen i Minori.",
+    "lat": 40.650419,
+    "lng": 14.627707,
+    "description": "Historisk vandrerute mellom Minori og Maiori gjennom sitronlunder med utsikt over Amalfikysten.",
     "video": "https://www.facebook.com/reel/1646501096855851",
     "todoist": "https://app.todoist.com/app/task/6j7HC8VGRQGPwJJ4",
     "info": "https://www.camminoregio.it/tappa-5-maiori-minori-atrani-amalfi/",
-    "details": "Utdrag fra etappe Maiori–Amalfi, snudd til Minori–Maiori. Avgrenset ved basilikaen i Minori.",
+    "details": "Ca. 3,9 km én vei for varianten i videoen. Stien ble brukt til transport av sitroner til markedene. Mulighet for å besøke sitrongårder og kjøpe limonade. Mange trapper; ta med vann og unngå den varmeste delen av dagen.",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Udsigt_over_Maiori_fra_citronstien.jpg?width=800",
     "imageCredit": "Sten Porse",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Udsigt_over_Maiori_fra_citronstien.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "routeType": "Dagstur",
+    "routeUrl": "",
+    "routeSource": "https://www.camminoregio.it/tappa-5-maiori-minori-atrani-amalfi/",
     "tags": [
       "Amalfikysten",
-      "Fjelltur"
+      "Fjelltur",
+      "Kulturhistorie",
+      "Kystvandring",
+      "Sitronlunder",
+      "Utsiktspunkt"
     ],
-    "stops": [],
-    "lat": 40.650419,
-    "lng": 14.627707,
-    "routeSource": "https://www.camminoregio.it/tappa-5-maiori-minori-atrani-amalfi/",
     "routeNote": "Utdrag fra etappe Maiori–Amalfi, snudd til Minori–Maiori. Avgrenset ved basilikaen i Minori. Opplastet GPX, ikke kontrollert mot stengninger.",
     "route": {
       "coordinates": [
@@ -73140,6 +73156,7 @@
       ],
       "distanceKm": 1.99,
       "confidence": "Kontrollert GPX-geometri"
-    }
+    },
+    "stops": []
   }
 ]
