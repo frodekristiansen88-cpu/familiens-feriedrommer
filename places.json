@@ -59266,5 +59266,38 @@
       "confidence": "Foreløpig GPX – ikke kvalitetssikret"
     },
     "stops": []
+  },
+  {
+    "id": "6j7GjJhvWcPGcVf4",
+    "name": "OVO Patagonia",
+    "country": "Argentina",
+    "category": "Aktiviteter og opplevelser",
+    "lat": -49.24287,
+    "lng": -72.892921,
+    "description": "Overnatt i en gjennomsiktig kapsel på en fjellvegg med utsikt mot Fitz Roy, med guidet fottur og via ferrata.",
+    "video": "https://www.facebook.com/reel/1200180626027030",
+    "todoist": "https://app.todoist.com/app/task/6j7GjJhvWcPGcVf4",
+    "info": "https://ovopatagonia.com/",
+    "details": "Fire kapsler for to personer hver, omtrent 270 meter over dalbunnen. Guidet fottur ca. 2,5 km og 300 høydemeter, omtrent én time, etterfulgt av via ferrata. Transport fra El Chaltén, middag og frokost inngår normalt. Fire personer trenger to kapsler. Sjekk aldersgrenser og værforbehold. Kartnålen er omtrentlig, fra https://www.ehotelsreviews.com/ovo-patagonia-12532325-en\n\nADGANG OG AVGIFT\nBetalt opplevelse med reservasjon. Sjekk datoavhengig pris og kampanjer.",
+    "image": "https://h-img2.us2.cloudbeds.com/uploads/7207553791430656/dsc03183_1~~66631ac264541.jpg",
+    "imageCredit": "",
+    "imageSource": "",
+    "imageLicense": "",
+    "routeType": "Enkeltsted",
+    "routeUrl": "",
+    "routeSource": "",
+    "tags": [
+      "Avgiftsbelagt",
+      "Fjelltur",
+      "Guidet aktivitet",
+      "Patagonia",
+      "Reservasjon påkrevd",
+      "Unik overnatting",
+      "Utsiktspunkt",
+      "Via ferrata"
+    ],
+    "routeNote": "",
+    "route": {},
+    "stops": []
   }
 ]
