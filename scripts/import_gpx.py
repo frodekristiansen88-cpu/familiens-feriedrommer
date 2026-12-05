@@ -15,6 +15,10 @@ from pathlib import Path
 
 DATA = Path("places.json")
 SOURCES = {
+    "Anillo Vindio (Anillo de Picos)": [
+        "https://edicionesdesnivel.com/static/pdf/Anillo-Vindio-por-Aliseda.gpx",
+        "https://edicionesdesnivel.com/static/pdf/Anillo-Vindio-por-Aliseda_LoQ51dq.gpx",
+    ],
     "Fishermen’s Trail – Porto Covo til Sagres": [
         "https://www.lonesomewoodtrails.com/generated/trails/rota-vicentina/rota-vicentina-full.gpx",
     ],
@@ -172,6 +176,11 @@ def main():
                     lo, hi = expected_bounds[place["name"]]
                     if not (lo <= length <= hi):
                         raise ValueError(f"GPX length {length:.1f} km does not match selected trail ({lo}-{hi} km)")
+                if place["name"] == "Anillo Vindio (Anillo de Picos)":
+                    if not (50 <= length <= 75) or km(points[0], points[-1]) > 1 or max(km(a,b) for a,b in zip(points,points[1:])) > 1:
+                        raise ValueError("Anillo Vindio: unexpected length, loop closure or continuity")
+                    if any(not (43.05 <= p[0] <= 43.40 and -5.20 <= p[1] <= -4.70) for p in points):
+                        raise ValueError("Anillo Vindio: points outside Picos de Europa")
                 if place["name"] == "Liechtenstein Trail" and not (55 <= length <= 90):
                     raise ValueError(f"Incomplete Liechtenstein Trail: {length:.1f} km")
                 if place["name"] == "Fishermen’s Trail – Porto Covo til Sagres":
