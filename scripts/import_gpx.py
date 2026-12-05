@@ -15,6 +15,9 @@ from pathlib import Path
 
 DATA = Path("places.json")
 SOURCES = {
+    "Fishermen’s Trail – Porto Covo til Sagres": [
+        "https://www.lonesomewoodtrails.com/generated/trails/rota-vicentina/rota-vicentina-full.gpx",
+    ],
     "GR131 La Palma (El Bastón)": [
         "https://hiking-trails.com/wp-content/uploads/2026/03/GR-131-La-Palma.gpx",
     ],
@@ -171,7 +174,12 @@ def main():
                         raise ValueError(f"GPX length {length:.1f} km does not match selected trail ({lo}-{hi} km)")
                 if place["name"] == "Liechtenstein Trail" and not (55 <= length <= 90):
                     raise ValueError(f"Incomplete Liechtenstein Trail: {length:.1f} km")
-                if not (0.15 <= length <= 90):
+                if place["name"] == "Fishermen’s Trail – Porto Covo til Sagres":
+                    if not (150 <= length <= 180) or km(points[0], (37.852062, -8.790560)) > 1 or km(points[-1], (37.006418, -8.942290)) > 1:
+                        raise ValueError("GPX does not match Porto Covo–Sagres")
+                    if any(not (36.95 <= p[0] <= 37.90 and -9.05 <= p[1] <= -8.65) for p in points) or max(km(a,b) for a,b in zip(points,points[1:])) > 1:
+                        raise ValueError("Unexpected location or discontinuity")
+                elif not (0.15 <= length <= 90):
                     raise ValueError(f"Suspicious trail length: {length:.1f} km")
                 if place["name"] == "GR131 La Palma (El Bastón)" and any(not (28.42 <= p[0] <= 28.86 and -18.02 <= p[1] <= -17.70) for p in points):
                     raise ValueError("GPX points outside La Palma bounds")
